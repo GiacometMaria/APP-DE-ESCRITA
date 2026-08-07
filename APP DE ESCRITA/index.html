@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ateliê das Palavras - Escrita Criativa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="login-screen" class="paper-card">
+    <h1 class="vintage-title">Clube dos Escritores</h1>
+    <p class="subtitle">Identifique-se para abrir seu caderno de rascunhos</p>
+    
+    <form id="login-form">
+      <div class="input-group">
+        <label for="username">Autor(a):</label>
+        <input type="text" id="username" placeholder="Seu nome ou pseudônimo" required>
+      </div>
+      
+      <div class="input-group">
+        <label for="password">Chave Secreta:</label>
+        <input type="password" id="password" placeholder="Sua senha" required>
+      </div>
+
+      <button type="submit" class="btn-vintage">Entrar no Ateliê</button>
+    </form>
+  </div>
+
+  <div id="app-screen" class="hidden">
+    <header class="app-header">
+      <div>
+        <h2>Caderno de Escrita</h2>
+        <p>Bem-vindo(a), <span id="author-name"></span></p>
+      </div>
+      <button id="logout-btn" class="btn-vintage small">Sair</button>
+    </header>
+
+    <main class="workspace">
+      <section class="editor-section paper-sheet">
+        <div class="controls">
+          <input type="text" id="doc-title" placeholder="Título da sua obra..." class="paper-input">
+          
+          <select id="doc-category" class="paper-select">
+            <option value="Poema">Poema</option>
+            <option value="Conto">Conto</option>
+            <option value="Romance">Romance</option>
+            <option value="Pensamento">Pensamento Solto</option>
+          </select>
+        </div>
+
+        <textarea id="doc-content" placeholder="Era uma vez, numa noite fria..." rows="15"></textarea>
+
+        <div class="editor-footer">
+          <span id="word-count">0 palavras</span>
+          <button id="save-btn" class="btn-vintage">Salvar Texto</button>
+        </div>
+      </section>
+
+      <aside class="saved-section paper-sheet">
+        <h3>Seus Rascunhos</h3>
+        <ul id="saved-list">
+          </ul>
+      </aside>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
